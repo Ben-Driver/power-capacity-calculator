@@ -1,7 +1,7 @@
 {
-  "name": "mix-attempt",
+  "name": "power-capacity-calculator",
   "version": "1.0.0",
-  "description": "",
+  "description": "A responsive data center power capacity calculator built with Vue 2. Estimates power draw, cooling load, and maximum rack capacity for a facility.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -13,9 +13,9 @@
     "prod": "npm run production",
     "production": "cross-env NODE_OPTIONS=--openssl-legacy-provider NODE_ENV=production node_modules/webpack/bin/webpack.js --no-progress --hide-modules --config=node_modules/laravel-mix/setup/webpack.config.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": ["vue", "calculator", "data-center", "power"],
+  "author": "Ben Driver",
+  "license": "MIT",
   "devDependencies": {
     "browser-sync": "^2.26.7",
     "browser-sync-webpack-plugin": "2.0.1",
