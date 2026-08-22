@@ -208,8 +208,7 @@
             }
         },
         computed: {
-            // Chain preserved exactly as originally written; only moved from
-            // methods to computed so Vue caches each result until its inputs change.
+            // computed instead of methods so Vue caches these between renders
             ampPerServe() {
                 return (this.powerPerServer / this.powerVAC);
             },
@@ -245,8 +244,7 @@
             }
         },
         methods: {
-            // Live feedback while typing: warn if out of range, but don't fight
-            // the user by rewriting the field mid-keystroke.
+            // warn while typing, without rewriting the field mid-keystroke
             onProductionLoadInput() {
                 const value = this.productionLoad;
                 if (value === '' || value === null || isNaN(value)) {
@@ -257,7 +255,7 @@
                     ? 'Must be between 50% and 100%.'
                     : '';
             },
-            // Hard-enforce the 50-100 range once the user leaves the field.
+            // enforce the 50-100 range once the user leaves the field
             onProductionLoadBlur() {
                 let value = this.productionLoad;
                 if (value === '' || value === null || isNaN(value)) {

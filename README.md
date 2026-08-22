@@ -12,12 +12,12 @@ load, total facility power, and maximum rack capacity.
 
 Given a facility's rack layout and power specs, the calculator estimates:
 
-- **Power draw per server** — amps and kW, from power supply wattage and voltage
-- **Power draw per rack** — kW per rack based on servers per rack
-- **Cooling load per rack** — BTUs, plus sensible and nominal tons of air
+- **Power draw per server**: amps and kW, from power supply wattage and voltage
+- **Power draw per rack**: kW per rack based on servers per rack
+- **Cooling load per rack**: BTUs, plus sensible and nominal tons of air
   (using a configurable production load / de-rating percentage)
-- **Facility totals** — total kilowatts and watts per square foot
-- **Maximum rack count** — how many racks a given floor space can support at
+- **Facility totals**: total kilowatts and watts per square foot
+- **Maximum rack count**: how many racks a given floor space can support at
   a chosen layout pitch (7 or 8 ft)
 
 All values update live as inputs change, with input validation on the
@@ -25,10 +25,10 @@ production load field (must be between 50% and 100%).
 
 ## Tech stack
 
-- **Vue 2** (Options API, single-file component) — the entire app lives in
+- **Vue 2** (Options API, single-file component), the entire app lives in
   [`src/components/Calculator.vue`](src/components/Calculator.vue)
 - **Laravel Mix** (webpack 4) for bundling into a single static file
-- No backend — a self-contained, embeddable front-end widget with a dark,
+- No backend, just a self-contained, embeddable front-end widget with a dark,
   responsive UI
 
 ## Running locally
@@ -56,4 +56,4 @@ Other available scripts: `npm run dev` (development build), `npm run watch`
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
